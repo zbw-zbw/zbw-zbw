@@ -24,8 +24,6 @@
 | --- | --- | --- | --- |
 | 🖼️ **Image Harvest** | Chrome Extension | Bulk-download images from any webpage. Supports Shadow DOM, CSS backgrounds, similar-image detection & reverse search. 100% local. | [Install](https://chromewebstore.google.com/detail/iecgnjidmogebokcfnejncgnelcepffo) · [Repo](https://github.com/zbw-zbw/image-harvest) |
 | 📱 **QR Code Generator** | Chrome Extension | Smart QR code generation & decoding with visual URL parameter editing, multi-source decoding (clipboard / local / URL). | [Install](https://chromewebstore.google.com/detail/qr-code-generator-scanner/jklnokpkcmlbchlhegebjbhdhdamnmpg) · [Repo](https://github.com/zbw-zbw/qr-code-generator) |
-| 🔥 **Geek News Aggregator** | Web App | A daily-updated news hub for developer & AI communities, with 6 categories of intelligent classification. | [Repo](https://github.com/zbw-zbw/news-aggregator) |
-| 🛠️ **Dev Toolbox** | Web App | A collection of everyday utilities to boost coding productivity. | [Repo](https://github.com/zbw-zbw/dev-toolbox) |
 
 > More experimental projects → [See all repositories](https://github.com/zbw-zbw?tab=repositories)
 
