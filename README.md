@@ -16,20 +16,20 @@
 
 ---
 
-### 🚀 My Products
+### My Products
 
 > I focus on crafting **small but delightful** tools — across browser extensions, web apps, and developer utilities.
 
 | Product | Type | Description | Link |
 | --- | --- | --- | --- |
-| 🖼️ **Image Harvest** | Chrome Extension | Bulk-download images from any webpage. Supports Shadow DOM, CSS backgrounds, similar-image detection & reverse search. 100% local. | [Install](https://chromewebstore.google.com/detail/iecgnjidmogebokcfnejncgnelcepffo) · [Repo](https://github.com/zbw-zbw/image-harvest) |
-| 📱 **QR Code Generator** | Chrome Extension | Smart QR code generation & decoding with visual URL parameter editing, multi-source decoding (clipboard / local / URL). | [Install](https://chromewebstore.google.com/detail/qr-code-generator-scanner/jklnokpkcmlbchlhegebjbhdhdamnmpg) · [Repo](https://github.com/zbw-zbw/qr-code-generator) |
+| **Image Harvest** | Chrome Extension | Bulk-download images from any webpage. Supports Shadow DOM, CSS backgrounds, similar-image detection & reverse search. 100% local. | [Install](https://chromewebstore.google.com/detail/iecgnjidmogebokcfnejncgnelcepffo) · [Repo](https://github.com/zbw-zbw/image-harvest) |
+| **QR Code Generator** | Chrome Extension | Smart QR code generation & decoding with visual URL parameter editing, multi-source decoding (clipboard / local / URL). | [Install](https://chromewebstore.google.com/detail/qr-code-generator-scanner/jklnokpkcmlbchlhegebjbhdhdamnmpg) · [Repo](https://github.com/zbw-zbw/qr-code-generator) |
 
 > More experimental projects → [See all repositories](https://github.com/zbw-zbw?tab=repositories)
 
 ---
 
-### 💻 Tech Stack
+### Tech Stack
 
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
@@ -46,7 +46,7 @@
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <!-- 自部署 github-readme-stats（Vercel 实例 github-readme-stats-topaz-two-38，PAT_1 已配），
      自定义域名 stats.kyriewen.cn（Cloudflare CNAME 灰云 → vercel-dns）。 -->
@@ -68,17 +68,17 @@
 
 ---
 
-### 📫 Get in Touch
+### Get in Touch
 
-- ✍️ **Website**: [hi.kyriewen.cn](https://hi.kyriewen.cn)
-- 📧 **Email**: [coderkyriewen@gmail.com](mailto:coderkyriewen@gmail.com)
-- 🐦 **Twitter / X**: [@coderkyriewen](https://x.com/coderkyriewen)
-- 💼 **LinkedIn**: [kyriewen](https://www.linkedin.com/in/kyrie-wen-931727405)
-- 📝 **Juejin**: [juejin.cn/user/1239904848718135](https://juejin.cn/user/1239904848718135)
-- 💡 **SegmentFault**: [segmentfault.com/u/kyriewen](https://segmentfault.com/u/kyriewen)
+- **Website**: [hi.kyriewen.cn](https://hi.kyriewen.cn)
+- **Email**: [coderkyriewen@gmail.com](mailto:coderkyriewen@gmail.com)
+- **Twitter / X**: [@coderkyriewen](https://x.com/coderkyriewen)
+- **LinkedIn**: [kyriewen](https://www.linkedin.com/in/kyrie-wen-931727405)
+- **Juejin**: [juejin.cn/user/1239904848718135](https://juejin.cn/user/1239904848718135)
+- **SegmentFault**: [segmentfault.com/u/kyriewen](https://segmentfault.com/u/kyriewen)
 
 ---
 
 <p align="center">
-  <i>"Build small. Ship often. Stay independent." 🌱</i>
+  <i>"Build small. Ship often. Stay independent."</i>
 </p>
